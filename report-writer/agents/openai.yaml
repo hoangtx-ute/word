@@ -1,0 +1,4 @@
+interface:
+  display_name: "Report Writer"
+  short_description: "Viết, rà soát và định dạng báo cáo có căn cứ"
+  default_prompt: "Dùng $report-writer để viết, rà soát hoặc định dạng báo cáo theo tài liệu và phạm vi tôi cung cấp."
